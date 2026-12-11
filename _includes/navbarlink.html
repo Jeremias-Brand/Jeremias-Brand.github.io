@@ -6,6 +6,10 @@
     {% assign internal = false %}
   {% endif %}  
 {% endif %}
+{% assign scheme = include.link[1] | split: ":" | first %}
+{% if scheme == "mailto" %}
+  {% assign internal = false %}
+{% endif %}
 
 {% if internal %}
   {% capture linkurl %}{{ site.baseurl }}/{{ include.link[1] }}{% endcapture %}
