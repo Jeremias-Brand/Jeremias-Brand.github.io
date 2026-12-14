@@ -8,3 +8,7 @@ _site
 Thumbs.db
 ehthumbs.db
 github.io.sublime-workspace
+
+# local Claude files
+.claude/
+CLAUDE.md
