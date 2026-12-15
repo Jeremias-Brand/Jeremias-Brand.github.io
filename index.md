@@ -35,7 +35,7 @@ css: "/css/home.css"
 
     <article class="theme theme-flip" id="meiofauna">
       <figure class="theme-media">
-        <img src="/img/anfora15_boat.jpg" alt="Small boats resting on a muddy tidal flat at low tide at dusk">
+        <img src="/img/meiofauna_ecology_isanga.jpeg" alt="Sandy lake shore at Isanga with a person collecting samples in the shallow water">
       </figure>
       <div class="theme-body">
         <h3>Meiofauna ecology</h3>
