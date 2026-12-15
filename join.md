@@ -14,7 +14,7 @@ We offer MSc projects on the evolution and ecology of *Macrostomum* flatworms. D
 Our current research themes are:
 
 - **Diversification of *Macrostomum***: how mating behaviour, reproductive morphology and ecological opportunity shape speciation, with a focus on the *Macrostomum* radiation in the African Great Lakes. One hypothesis we are testing is that species that mate via hypodermic insemination, where sperm is injected through the partner's epidermis, have low speciation rates.
-- **Comparative genomics**: assembling and comparing flatworm genomes, including those of *Macrostomum* and planarians, to understand the evolution of reproduction-related genes and of genome structure.
+- **Comparative genomics**: speciation genomics and multi-omics approaches in flatworms.
 - **Meiofauna ecology**: combining high-throughput fluorescence imaging, morphometrics and stable isotope analysis to determine the position of *Macrostomum* in the food web, and using population genetics to measure gene flow across species' ranges.
 
 ## Postdocs
