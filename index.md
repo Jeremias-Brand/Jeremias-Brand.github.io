@@ -2,19 +2,19 @@
 layout: home
 use-site-title: true
 title: Brand Group
+subtitle: Sexual selection and biodiversity
 bigimg: /img/plankton.jpeg
 css: "/css/home.css"
 full_width: true
 ---
 
 <div class="hero-content">
-<p>Welcome to the Brand Group. We are an Ambizione research group at the University of Basel. We collaborate with the 
-<a href="http://www.salzburgerlab.org">Salzburger Lab</a> 
-for field work in Zambia and Tanzania. Flatworms are our model systems to study how sexual reproduction shapes biodiversity. Currently, our main focus is the adaptive radiation of flatworms in East Africa. </p>
-<p>If you are interested in doing a MSc with us get in touch via jeremias.brand@unibas.ch. Projects can be exclusively based in Basel or involve field work in East Africa, depending on interest. Currently, I do not have funding for a Postdoc position but I would be delighted to support any grant applications for Postdocs to join the team.</p>
+<p class="lead-intro">We are a group at the University of Basel. Using free-living flatworms as model systems, we study why some lineages diversify while others do not, and how sexual selection contributes to speciation.</p>
+<p>Our research has three main themes: the <a href="#radiation">diversification of <i>Macrostomum</i></a>, comparative genomics of flatworms, and the <a href="#meiofauna">ecology of meiofauna</a>, the microscopic animals that live between sediment grains. We collaborate with the <a href="http://www.salzburgerlab.org">Salzburger Lab</a> on field work in Zambia and Tanzania.</p>
+<p class="join-callout">Information for prospective MSc students and postdocs: <a href="/join">Join us&nbsp;&rarr;</a></p>
 
 
-<h2>Why do some lineages diversify while others do not?</h2>
+<h2 id="radiation">Why do some lineages diversify while others do not?</h2>
 </div>
 
 
@@ -29,7 +29,7 @@ for field work in Zambia and Tanzania. Flatworms are our model systems to study 
 </div>
 
 <div class="hero-content">
-<h2><i>Macrostomum</i> - an ideal model</h2>
+<h2 id="macrostomum"><i>Macrostomum</i> - an ideal model</h2>
 </div>
 
 <div class="image-text-grid">
@@ -39,7 +39,7 @@ for field work in Zambia and Tanzania. Flatworms are our model systems to study 
   </div>
 </div>
 <div class="hero-content">
-<h2>Meiofauna Ecology</h2>
+<h2 id="meiofauna">Meiofauna Ecology</h2>
 </div>
 <div class="image-text-grid">
   <img src="/img/anfora15_boat.jpg" alt="Small boats resting on a muddy tidal flat at low tide at dusk">

@@ -141,3 +141,16 @@ body {
   }
 
 
+
+/* Landing intro */
+.hero-content .lead-intro {
+  font-size: 1.3em;
+  line-height: 1.6;
+  margin-top: 2rem;
+}
+
+.hero-content .join-callout {
+  border-left: 4px solid #0085a1;
+  background: #f4f8f9;
+  padding: 1rem 1.25rem;
+}
